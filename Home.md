@@ -1,0 +1,5 @@
+Welcome to the OT281-python wiki!
+
+Aqui pondremos el cronograma y demás contenidos que vayamos generando en la aceleración.
+
+![image](https://user-images.githubusercontent.com/2921066/184923238-1c7d1d47-f183-4f31-be3a-37783357bfd6.png)
