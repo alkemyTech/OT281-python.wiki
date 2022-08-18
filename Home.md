@@ -9,3 +9,8 @@ Aqui pondremos el cronograma y demás contenidos que vayamos generando en la ace
 Reunión del 17/08/2022 - Motores en Marcha
 
 https://vimeo.com/740482741/f41a9714c3
+
+Reunión de planning sprint 1
+
+https://vimeo.com/740871083/1b5feaf969
+
