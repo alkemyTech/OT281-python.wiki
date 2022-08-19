@@ -14,3 +14,7 @@ Reunión de planning sprint 1
 
 https://vimeo.com/740871083/1b5feaf969
 
+Reunión daily scrum del 19/08/2022
+
+https://vimeo.com/741221717/2abddca228
+
