@@ -1,12 +1,22 @@
+# Introducción
+
 En este apartado estableceremos las convenciones con el objetivo de establecer un marco de trabajo.
 
 # Primer sprint
 
-**Estructura nombre archivos sql**
+## Estructura de archivos del proyecto
 
-_LETRAGRUPO_uni_nombre_de_la_universidad.sql__
+Se decidió adoptar la estructura de archivos utilizada por la plataforma Astronomer (más info: https://www.astronomer.io/guides/airflow-sql-tutorial/).
 
-**Nombre columnas**
+![image](https://user-images.githubusercontent.com/105678878/186000288-069ff628-232c-4e2c-b61b-db067b9bb994.png)
+
+## SQL
+
+### Estructura nombre archivos sql
+
+_LETRAGRUPO_uni_nombre_de_la_universidad.sql_
+
+### Nombre columnas
 
 - university
 - career
@@ -19,3 +29,27 @@ _LETRAGRUPO_uni_nombre_de_la_universidad.sql__
 - postal_code
 - location
 - email
+
+Nota: Se llenarán con NULLs aquellas columnas cuyos valores no se encuentren en la fuente de información.
+
+## DAGs
+
+### Estructura nombre archivos DAG
+
+_LETRAGRUPO_uni_nombre_de_la_universidad.py_
+
+### Diseño
+
+Para la tarea "Configurar un DAG, sin consultas, ni procesamiento", se debe *diseñar* el DAG.
+
+Para esto definiremos funciones de Python vacías y utilizaremos PythonOperators que ejecutarán estas funciones para cumplir las tareas del DAG.
+
+Se debe documentar que operators se utilizarán en el futuro para realizar dichas tareas.
+
+### Parámetros
+
+* Cantidad de retries: 5
+* Intervalo de retries: 5 segundos
+* Start date: (por definir)
+
+
