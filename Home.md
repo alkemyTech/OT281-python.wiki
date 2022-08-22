@@ -18,3 +18,5 @@ Reunión daily scrum del 19/08/2022
 
 https://vimeo.com/741221717/2abddca228
 
+Reunión daily scrum del 22/08/2022
+https://vimeo.com/742021076/4fbb7d4adf
