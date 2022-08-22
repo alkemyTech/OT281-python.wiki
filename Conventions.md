@@ -14,6 +14,7 @@ _LETRAGRUPO_uni_nombre_de_la_universidad.sql__
 - first_name
 - last_name
 - gender
+- birth_date
 - age
 - postal_code
 - location
