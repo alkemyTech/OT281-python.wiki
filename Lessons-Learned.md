@@ -5,3 +5,6 @@
 - 19/08/22: les dejo un link para que podamos transformar la fecha a un formato adecuado. Así filtramos como corresponde:
 https://www.postgresqltutorial.com/postgresql-date-functions/postgresql-to_date/
 
+## Ubuntu (en Windows)
+
+- 22/08/22: Para pegar texto en la consola se debe hacer click derecho en el título de la ventana -> Editar -> Pegar.
