@@ -8,3 +8,9 @@ https://academy.alkemy.org/curso/python/contenidos/clase-1-introduccion-a-flujos
 
 # Guía definitiva de Airflow
 [Guia](https://www.astronomer.io/ebooks/dags-definitive-guide.pdf)
+
+# Airflow Hooks Explained 101
+https://hevodata.com/learn/airflow-hooks/
+
+# From Local Filesystem to Amazon S3
+https://airflow.apache.org/docs/apache-airflow-providers-amazon/stable/operators/transfer/local_to_s3.html
