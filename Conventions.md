@@ -10,6 +10,11 @@ Se decidió adoptar la estructura de archivos utilizada por la plataforma Astron
 
 ![image](https://user-images.githubusercontent.com/105678878/186000288-069ff628-232c-4e2c-b61b-db067b9bb994.png)
 
+Se agrega a la estructura del proyecto:
+* Folder `assets`, donde irán archivos suplementarios que no produjimos nosotros, por ejemplo el .csv de codigo postal y ciudades.
+* Folder `datasets`, donde irán los .csv que transformamos con pandas.
+* Folder `files`, donde irán los .csv que son fiel imagen de lo que extrajimos de postgres.
+
 ## SQL
 
 ### Estructura nombre archivos sql
