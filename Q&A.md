@@ -9,7 +9,7 @@ En esta sección, se describen las preguntas necesarias para resolver al momento
 > Es necesario definir el nombre entre todos de la conexión (pregunta 5.).
 3. ¿Cómo debemos definir el nombre de los tasks?
 4. ¿Qué operadores/hooks son más convenientes para cada task?
-> Para la extracción, se debe usar el PythonOperator y dentro de esa función llamada, instanciar el PostgresHook ya que con él se puede obtener una extracción de la información usando `copy_export`. Chequear [link](https://betterdatascience.com/apache-airflow-postgres-database/).
+> Para la extracción, se debe usar el PythonOperator y dentro de esa función llamada, instanciar el PostgresHook ya que con él se puede obtener una extracción de la información usando `copy_expert`. Chequear [link](https://hevodata.com/learn/airflow-hooks/).
 > Para la transformación, se usa PythonOperator.
 > Para la carga, se debe usar LocalFilesystemToS3Operator. Se puede obtener información en [este link](https://airflow.apache.org/docs/apache-airflow-providers-amazon/stable/operators/transfer/local_to_s3.html).
 5. ¿Qué nombre definimos para la conexión a la base de datos?
