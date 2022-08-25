@@ -1,4 +1,3 @@
-# Q&A
 En esta sección, se describen las preguntas necesarias para resolver al momento de definir criterios y convenciones.
 1. ¿Cómo debemos setear el basicConfig() del logger?
 > No será necesario realizar una acción logging al iniciar del DAG. Está bien con hacer log dentro de las acciones.
@@ -13,3 +12,5 @@ En esta sección, se describen las preguntas necesarias para resolver al momento
 > Para la transformación, se usa PythonOperator.
 > Para la carga, se debe usar LocalFilesystemToS3Operator. Se puede obtener información en [este link](https://airflow.apache.org/docs/apache-airflow-providers-amazon/stable/operators/transfer/local_to_s3.html).
 5. ¿Qué nombre definimos para la conexión a la base de datos?
+> Se debe definir el nombre del connection ID: se propone 'db_universidades_postgres'.
+6. Para guardar los archivos de transformación ¿se elije la carpeta `plugins` (ya en la estructura propuesta por Astronomer) o la carpeta `libs`?
