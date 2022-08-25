@@ -21,3 +21,9 @@ https://youtu.be/yejn5WBwxI0
 https://youtu.be/HGTA10akCW8
 
 https://youtu.be/sC9-4VCEP2A
+
+# Install Apache Airflow on Windows using Windows Subsystem for Linux (WSL)
+https://www.youtube.com/watch?v=M521KLHGaZc
+
+# Astro CLI
+https://docs.astronomer.io/software/install-cli
