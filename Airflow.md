@@ -14,3 +14,10 @@ https://hevodata.com/learn/airflow-hooks/
 
 # From Local Filesystem to Amazon S3
 https://airflow.apache.org/docs/apache-airflow-providers-amazon/stable/operators/transfer/local_to_s3.html
+
+# Otros cursos en Youtube
+https://youtu.be/yejn5WBwxI0
+
+https://youtu.be/HGTA10akCW8
+
+https://youtu.be/sC9-4VCEP2A
