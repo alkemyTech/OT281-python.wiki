@@ -7,15 +7,12 @@ Aqui pondremos el cronograma y demás contenidos que vayamos generando en la ace
 ## Reuniones
 
 Reunión del 17/08/2022 - Motores en Marcha
-
 https://vimeo.com/740482741/f41a9714c3
 
-Reunión de planning sprint 1
-
+Reunión de Planning Sprint 1
 https://vimeo.com/740871083/1b5feaf969
 
 Reunión daily scrum del 19/08/2022
-
 https://vimeo.com/741221717/2abddca228
 
 Reunión daily scrum del 22/08/2022
@@ -23,4 +20,7 @@ https://vimeo.com/742021076/4fbb7d4adf
 
 Reunión retro sprint 23/08/2022
 https://vimeo.com/742398548/030d3de778
+
+Reunión Planning Sprint 2 24/08/2022
+https://vimeo.com/742811208/6855eaa8fb
 
