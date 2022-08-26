@@ -24,3 +24,11 @@ https://vimeo.com/742398548/030d3de778
 Reunión Planning Sprint 2 24/08/2022
 https://vimeo.com/742811208/6855eaa8fb
 
+Reunión daily scrum del 25/08/2022
+https://vimeo.com/743539386/91b0fd5679
+
+Reunión daily scrum del 26/08/2022
+https://vimeo.com/743539203/9dd55403b0
+
+
+
