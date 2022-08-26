@@ -57,4 +57,7 @@ Se debe documentar que operators se utilizarán en el futuro para realizar dicha
 * Intervalo de retries: 5 segundos
 * Start date: (por definir)
 
+### Connections Parameters
+
+postgres_conn_id = "db_universidades_postgres
 
