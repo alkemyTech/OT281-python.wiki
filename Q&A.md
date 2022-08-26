@@ -14,3 +14,4 @@ En esta sección, se describen las preguntas necesarias para resolver al momento
 5. ¿Qué nombre definimos para la conexión a la base de datos?
 > Se define el nombre del connection ID: se propone 'db_universidades_postgres'.
 6. Para guardar los archivos de transformación ¿se elije la carpeta `plugins` (ya en la estructura propuesta por Astronomer) o la carpeta `libs`?
+> Se deja de forma momentánea el archivo de transformación con pandas dentro del archivo de DAG.
