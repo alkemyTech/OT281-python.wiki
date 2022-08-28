@@ -1,3 +1,6 @@
+## Airflow
+- 28/08/22: para probar si el DAG funciona, acordarse de hacer la prueba con una fecha pasada como start_date.
+
 ## GitHub
 - 18/08/22: para poder realizar una carpeta trackeada por Git, es necesario tener archivos en su interior para poder realizar los commits.
 
