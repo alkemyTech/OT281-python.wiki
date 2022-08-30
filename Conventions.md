@@ -59,5 +59,6 @@ Se debe documentar que operators se utilizarán en el futuro para realizar dicha
 
 ### Connections Parameters
 
-postgres_conn_id = "db_universidades_postgres
+postgres_conn_id = "db_universidades_postgres"
+conexión a S3 = "universidades_S3"
 
