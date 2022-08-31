@@ -31,7 +31,7 @@ https://www.youtube.com/watch?v=M521KLHGaZc
 # Astro CLI
 https://docs.astronomer.io/software/install-cli
 
-#Airflow Dynamic DAGs: The powerful way with Jinja and YAML
+# Airflow Dynamic DAGs: The powerful way with Jinja and YAML
 https://www.youtube.com/watch?v=HuMgMTHrkn4&ab_channel=DatawithMarc
 
 # Dynamically Generating DAGs in Airflow
