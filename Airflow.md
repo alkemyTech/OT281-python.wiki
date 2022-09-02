@@ -14,9 +14,12 @@ https://hevodata.com/learn/airflow-hooks/
 
 # From Local Filesystem to Amazon S3
 https://airflow.apache.org/docs/apache-airflow-providers-amazon/stable/operators/transfer/local_to_s3.html
+
 ## Quickstart AWS SDK for Python.
 https://boto3.amazonaws.com/v1/documentation/api/latest/guide/quickstart.html
 
+## How to use Boto3 to upload files to an S3 Bucket?
+https://www.learnaws.org/2022/07/13/boto3-upload-files-s3/
 
 # Otros cursos en Youtube
 https://youtu.be/yejn5WBwxI0
