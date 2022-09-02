@@ -33,4 +33,5 @@ https://vimeo.com/743539203/9dd55403b0
 Reunión daily scrum del 29/08/2022
 https://vimeo.com/744335042/6169fac5b8
 
-
+Reunión daily scrum del 02/09/2022
+https://vimeo.com/745891160/29e89bb462
