@@ -14,6 +14,11 @@ Se agrega a la estructura del proyecto:
 * Folder `assets`, donde irán archivos suplementarios que no produjimos nosotros, por ejemplo el .csv de codigo postal y ciudades.
 * Folder `datasets`, donde irán los .csv que transformamos con pandas.
 * Folder `files`, donde irán los .csv que son fiel imagen de lo que extrajimos de postgres.
+* Folder `plugins\dynamic_dags` , contiene archivos necesarios para el uso de los dynamic dags:
+         - LETRAGRUPO_config_uni_nombre_de_universidad.yaml < archivo de configuración especifico de cada universidad
+         - LETRAGRUPO_generators.py    < archivo generador de los dags dinamicos
+         - LETRAGRUPO_template.jinja2  < archivo jinja con el template de como se debe diseñar el dag
+  
 
 ## SQL
 
