@@ -74,6 +74,8 @@ Se debe documentar que operators se utilizarán en el futuro para realizar dicha
 
 ![image (28)](https://user-images.githubusercontent.com/80360751/189126581-cbfba9b3-1b71-4523-bbd7-186e19b68075.png)
 
-### Estructura nombre archivos Logger
-
-LETRAGRUPO_logger.cfg
+Se agrega a la estructura del proyecto:
+* Folder `datasets`, se encuentra el archivo .xml de posts en Stack.
+* Folder `libs`, .
+* Folder `logs` , contiene archivos .cfg para la configuraciones de logs de cada grupo:
+         - LETRAGRUPO_logger.cfg < archivo de configuración especifico de cada universidad
