@@ -79,3 +79,9 @@ Se agrega a la estructura del proyecto:
 * Folder `libs`, .
 * Folder `logs` , contiene archivos .cfg para la configuraciones de logs de cada grupo:
          - LETRAGRUPO_logger.cfg < archivo de configuración especifico de cada universidad
+
+## Convenciones de configuración
+* Nivel mínimo de logueo: DEBUG
+* Número de `loggers`:
+* Número de `handlers`:
+* Número de `formatters`:
