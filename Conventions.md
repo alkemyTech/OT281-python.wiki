@@ -2,7 +2,7 @@
 
 En este apartado estableceremos las convenciones con el objetivo de establecer un marco de trabajo.
 
-# Primer sprint
+# Primer Proyecto AirFlow
 
 ## Estructura de archivos del proyecto
 
@@ -67,3 +67,13 @@ Se debe documentar que operators se utilizarán en el futuro para realizar dicha
 - postgres_conn_id = "db_universidades_postgres"
 - conexión a S3 = "universidades_S3"
 
+
+# Segundo Proyecto BigData
+
+## Estructura de archivos del proyecto
+
+![image (28)](https://user-images.githubusercontent.com/80360751/189126581-cbfba9b3-1b71-4523-bbd7-186e19b68075.png)
+
+### Estructura nombre archivos Logger
+
+LETRAGRUPO_logger.cfg
