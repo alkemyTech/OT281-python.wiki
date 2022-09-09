@@ -72,13 +72,26 @@ Se debe documentar que operators se utilizarán en el futuro para realizar dicha
 
 ## Estructura de archivos del proyecto
 
-![image (28)](https://user-images.githubusercontent.com/80360751/189126581-cbfba9b3-1b71-4523-bbd7-186e19b68075.png)
+![image](https://user-images.githubusercontent.com/105678878/189338464-d30ec85e-2f3e-42c2-9946-4cfa9c4220ae.png)
 
-Se agrega a la estructura del proyecto:
-* Folder `datasets`, se encuentra el archivo .xml de posts en Stack.
-* Folder `libs`, .
-* Folder `logs` , contiene archivos .cfg para la configuraciones de logs de cada grupo:
-         - LETRAGRUPO_logger.cfg < archivo de configuración especifico de cada universidad
+Descripción de cada carpeta:
+* **Folder `datasets`**: se encuentra el archivo .xml de _posts _en Stack.
+* **Folder `libs`**: se encuentra la librería _chunckify.py_.
+También iremos guardando todas las librerías personales que generemos, bajo el nombre: "_LETRAGRUPO_nombre_librería.py_"
+* **Folder `logs`**: contiene archivos .cfg para la configuraciones de logs de cada grupo de datos.
+Se guardan bajo el nombre: "_LETRAGRUPO_logger.cfg_".
+* **Folder `notebooks`**: contiene las Jupyter Notebooks donde se realizarán análisis más profundos y visualizaciones sobre los .csv de la carpeta _output_.
+Se genera un archivo .ipynb por cada requerimiento y se guardan bajo el nombre "_LETRA_GRUPO_descripcion_requerimiento.ipynb_", por ej: "_D_top10_preguntas_mayor_actividad.ipynb_".
+* **Folder `output`**: contiene los archivos .csv generados por los archivos .py de la carpeta _src_.
+Se genera un archivo .csv por cada requerimiento y se guardan bajo el nombre "_LETRA_GRUPO_descripcion_requerimiento.csv_", por ej: "_D_top10_preguntas_mayor_actividad.csv_".
+* **Folder `src`**: contiene los archivos fuente .py que ejecutarán la lógica MapReduce para procesar todos los grupos de datos, y cada uno de sus requerimientos.
+Se utiliza un archivo .py por cada requerimiento y se guardan bajo el nombre "_LETRA_GRUPO_descripcion_requerimiento.py_", por ej: "_D_top10_preguntas_mayor_actividad.py_".
+
+## Estructura de campos del archivo posts.xml
+
+Extraído del archivo readme.txt que nos facilita Stack Overflow.
+
+![posts structure](https://user-images.githubusercontent.com/105678878/189340061-892a1ae0-eca2-4875-8a50-0dd590a31650.PNG)
 
 ## Convenciones de configuración
 * Nivel mínimo de logueo: DEBUG
