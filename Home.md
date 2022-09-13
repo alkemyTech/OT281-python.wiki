@@ -47,3 +47,6 @@ https://vimeo.com/747781797/dbc71306dc
 
 Reunión daily scrum del 09/09/2022
 https://vimeo.com/748151783/eabaf30101
+
+Reunion retro sprint del 13/09/2022
+https://vimeo.com/749323397/73b2a08561
