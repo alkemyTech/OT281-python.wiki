@@ -50,3 +50,6 @@ https://vimeo.com/748151783/eabaf30101
 
 Reunion retro sprint del 13/09/2022
 https://vimeo.com/749323397/73b2a08561
+
+Reunión planning sprint 5 del 14/09/2022
+https://vimeo.com/749751685/5bfe7b1dc4
