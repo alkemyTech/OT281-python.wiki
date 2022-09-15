@@ -38,3 +38,8 @@ https://github.com/big-data-europe/docker-hadoop/issues/95
 ## MapReduce with Python
 ### Learn how MapReduce deal with BIG data using the MRjob Python library
 https://medium.com/geekculture/mapreduce-with-python-5d12a772d5b3
+
+
+## Comandos Hadoop hdfs
+
+https://aprenderbigdata.com/comandos-hdfs/
