@@ -42,6 +42,7 @@ Una vez funciona Docker:
 
 ### Repo para M1
 - Se siguen los pasos del repo de [Matt](https://github.com/wxw-matt/docker-hadoop) y se levantan los nodos de Hadoop sin problemas.
+- ![Captura de Pantalla 2022-09-20 a la(s) 14 02 20](https://user-images.githubusercontent.com/76537245/191320317-0b132853-cece-4667-8343-275954c5c6d3.png)
 - Se realiza la configuración de los archivos de forma manual siguiendo los pasos del repo.
 - Se utilizan los archivos `mapper.py` y `reducer.py` del tutorial de [Boyu1997](https://dev.to/boyu1997/run-python-mapreduce-on-local-docker-hadoop-cluster-1g46) y se experimenta el error: `Error: java.lang.RuntimeException: PipeMapRed.waitOutputThreads(): subprocess failed with code 127`.
 - Para arreglar este error, es necesario revisar instalación de python2 o python3 en el `nodename`. En caso de no estar presentes, se procede a instalar desde la carpeta donde está el repo de Docker-Hadoop como se detalla en la [wiki de este repo](https://github.com/alkemyTech/OT281-python/wiki/BigData):
@@ -49,4 +50,4 @@ Una vez funciona Docker:
 > - Para python3: `docker exec -it namenode bash -c "apt update && apt install python3 -y"`
 - El uso de cada python en particular se debe a como inicia el código del `mapper.py` y el `reducer.py` (shebang):
 > - Para python2: `#!/usr/bin/env python`.
-> - Para python3: `#!/usr/bin/env python3`. 
+> - Para python3: `#!/usr/bin/env python3`.
