@@ -32,3 +32,21 @@ Una vez funciona Docker:
 
 - Ya debería funcionar correctamente, y para chequear los resultados: `hadoop fs -cat output11/part-00000` cambiando "output11" por el nombre que le hayas dado al output (los podés chequear todos con `hadoop dfs -ls -R`).
 
+## Hadoop con Docker (chip Apple M1)
+20/09/22
+
+### Uso de Repo propuesto en [Tutorial de Hadoop](https://dev.to/boyu1997/run-python-mapreduce-on-local-docker-hadoop-cluster-1g46)
+- Se prueba sin poder correr correctamente por diferencia de arquitectura entre chip M1 (máquina local) y AMD64 (imagen de nodos Docker).
+- <img width="705" alt="Captura de Pantalla 2022-09-18 a la(s) 14 10 31" src="https://user-images.githubusercontent.com/76537245/191316661-6fe2a7a8-1914-4151-a6a3-dccd07b69aef.png">
+- Se decide buscar otro repo que se adapte a la máquina local.
+
+### Repo para M1
+- Se siguen los pasos del repo de [Matt](https://github.com/wxw-matt/docker-hadoop) y se levantan los nodos de Hadoop sin problemas.
+- Se realiza la configuración de los archivos de forma manual siguiendo los pasos del repo.
+- Se utilizan los archivos `mapper.py` y `reducer.py` del tutorial de [Boyu1997](https://dev.to/boyu1997/run-python-mapreduce-on-local-docker-hadoop-cluster-1g46) y se experimenta el error: `Error: java.lang.RuntimeException: PipeMapRed.waitOutputThreads(): subprocess failed with code 127`.
+- Para arreglar este error, es necesario revisar instalación de python2 o python3 en el `nodename`. En caso de no estar presentes, se procede a instalar desde la carpeta donde está el repo de Docker-Hadoop como se detalla en la [wiki de este repo](https://github.com/alkemyTech/OT281-python/wiki/BigData):
+> - Para python2: `docker exec -it namenode bash -c "apt update && apt install python -y"`
+> - Para python3: `docker exec -it namenode bash -c "apt update && apt install python3 -y"`
+- El uso de cada python en particular se debe a como inicia el código del `mapper.py` y el `reducer.py` (shebang):
+> - Para python2: `#!/usr/bin/env python`.
+> - Para python3: `#!/usr/bin/env python3`. 
