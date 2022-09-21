@@ -60,3 +60,5 @@ https://vimeo.com/750003479/f4d5c2cb7b
 Reunión daily scrum del 19/09/2022
 https://vimeo.com/751392596/183ae14196
 
+Reunión daily scrum del 20/09/2022
+https://vimeo.com/752129107/17add86fc1
